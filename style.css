@@ -245,3 +245,35 @@ section[id]{scroll-margin-top:90px}
 .head.in .hand::after{transform:scaleX(1)}
 
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.label .role{clip-path:none}}
+
+/* ===== МОБІЛЬНА ВЕРСІЯ, доопрацювання ===== */
+@media (max-width:560px){
+  .top .wrap{padding-right:12px}
+  .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;overflow:visible}
+  .tabs a{padding:8px 2px;font-size:13px;text-align:center}
+  .brand{font-size:14px}
+  .brand img{width:32px;height:32px}
+  .map{grid-template-columns:1fr 1fr;gap:12px}
+  .map a{padding:14px 12px;border-radius:16px}
+  .map .ic{width:42px;height:42px;border-radius:12px;margin-bottom:8px}
+  .map .ic svg{width:24px;height:24px}
+  .map b{font-size:14px}
+  .map span{font-size:13px}
+  section{padding:40px 0}
+  .head{margin-bottom:18px}
+  .head .hand{font-size:24px}
+  body{font-size:17px}
+  .work{padding:18px;border-radius:18px}
+  .code{font-size:19px}
+  .deck{padding:10px;border-radius:18px}
+  .deck-bar .btn{margin-left:0;width:100%;justify-content:center}
+  .thumbs button{flex-basis:84px}
+  .bio{padding:20px}
+  .note{padding:20px 22px}
+  .page-head{padding-top:28px}
+  .contacts{grid-template-columns:1fr 1fr;gap:10px}
+  .contacts a{padding:12px 14px;font-size:14px;word-break:break-word}
+  .contacts b{font-size:13px}
+  .frame{box-shadow:5px 5px 0 var(--sun)}
+}
+@media (max-width:360px){.map{grid-template-columns:1fr}.contacts{grid-template-columns:1fr}}
